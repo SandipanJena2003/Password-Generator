@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Password Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Random Password Generator</h1>
+
+    <div class="password-box">
+      <input type="text" id="password" readonly placeholder="Click Generate Password" />
+      <i id="copyIcon" class="fa fa-copy"></i>
+    </div>
+
+    <button id="generateBtn">Generate Password</button>
+
+    <div id="notification">Password Copied!</div>
+  </div>
+</body>
+</html>
